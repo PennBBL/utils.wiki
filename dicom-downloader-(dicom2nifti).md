@@ -29,6 +29,8 @@ It has four main functions:
 [-download_dicoms DLALLDICOMS] 
 [-version]
 `
+
+
 **Note:** You must specify at least -download 1 or -upload 1, leaving both as the default of 0 will result in the following message 
 `Please specify either -download 1 and/or -upload 1, otherwise this script has no real purpose`
 
