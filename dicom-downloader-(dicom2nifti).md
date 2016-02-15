@@ -1,8 +1,8 @@
 ###**Motivation:** 
 
-The dicoms2nifti.py script created by Mark Elliott (**AND CHAD??**) serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
+The dicoms2nifti.py script created by Mark Elliott and Chad Jackson serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
 
-###**Script Overview (version 1) OR IS IT VERSION 3.0.1???:**
+###**Script Overview (version 3.0):**
 
 /import/monstrum/BBL_scripts/dicoms2nifti.py
 
@@ -29,6 +29,9 @@ It has four main functions:
 [-download_dicoms DLALLDICOMS] 
 [-version]
 `
+**Note:** You must specify at least -download 1 or -upload 1, leaving both as the default of 0 will result in the following message 
+`Please specify either -download 1 and/or -upload 1, otherwise this script has no real purpose`
+
  * -scanid SCANID 
   * required flag
   * scanid for scan sequence you wish to find
@@ -121,7 +124,11 @@ Downloading Dicoms with scanid 009047, sequence id 7, to /import/monstrum/tmp/NI
   * Default to 0
  
 * [-version]
+  * argument specifying if should print to screen the version of the script that you are running
+  * to view version simply add flag "-version", nothing needs to be written after it
+  * Example:
+      * Command: `/import/monstrum/BBL_scripts/dicoms2nifti.py -scanid 09047 -download 1 -outdir /import/monstrum/conte_815814/subjects/18004_9047/ -version`
+      * Output: `dicoms2nifti.py 3.0`
+  * Default to not show version
+  * **Note:** if you use the flag -version, the script will not actually run, it will simply print out the version number to your screen
 
-
-**Note:** You must specify at least -download 1 or -upload 1, leaving both as the default of 0 will result in the following message 
-`Please specify either -download 1 and/or -upload 1, otherwise this script has no real purpose`
