@@ -34,7 +34,7 @@ It has four main functions:
 **Note:** You must specify at least -download 1 or -upload 1, leaving both as the default of 0 will result in the following message 
 `Please specify either -download 1 and/or -upload 1, otherwise this script has no real purpose`
 
- * -scanid SCANID 
+* -scanid SCANID 
   * required flag
   * scanid for scan sequence you wish to find
   * Options (example): 9047, 009047, 09047
