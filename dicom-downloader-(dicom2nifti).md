@@ -1,6 +1,6 @@
 ###**Motivation:** 
 
-The dicoms2nifti.py script created by Mark Elliott and Chad Jackson serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
+The original dicoms2nifti.py script created by Mark Elliott and Chad Jackson serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
 
 ###**Script Overview (version 3.0):**
 
@@ -8,9 +8,9 @@ The dicoms2nifti.py script created by Mark Elliott and Chad Jackson serves as a 
 
 It has four main functions: 
  * Create directory structures for imaging sequence data (for a single scanid)
- * Download sequence data from xnat to monstrum (if the sequence is not found on monstrum, and download is specified)
- * Convert dicoms to niftis
- * Upload data from monstrum to xnat (**DOES THIS JUST UPLOAD THE NIFTI BACK IN???**) (and upload is specified)
+ * Download sequence dicoms from xnat to monstrum (if the sequence is not found on monstrum, and download is specified)
+ * Convert dicoms to niftis to either save to monstrum and/or XNAT
+ * Upload data from monstrum to xnat (caches the nifti back into XNAT) (and upload is specified)
 
 ###**Usage:**
 
@@ -61,7 +61,7 @@ It has four main functions:
   * Default to /import/monstrum/tmp/NIFTI/ (then creates a unique directory within there, example: /import/monstrum/tmp/NIFTI/f8e70b70-2e0c-43cf-b27d-a06322a8632c)
  
 * [-scantype SCANTYPE]
-  * argument specifying which scantype you wish to find the sequence data for **HOW THIS DIFFERENT THAN SEQNAME??**
+  * argument specifying which scantype you wish to find the sequence data for. This uses known sequence names and selects all of them based on SCANTYPE specified. Eg. bb1_restbold, bbl1_frac are both BOLD 
   * Options (example): DTI, MPRAGE, T2BULB
   * Default to all scantypes found for that scanid in xnat (all "matched" scantypes, unless -force_unmatched flag is set to 1)
  
@@ -77,7 +77,7 @@ It has four main functions:
   * Default to 0
  
 * [-seqname SEQNAME]
-  * argument specifying which sequence you wish to find the data for 
+  * argument specifying which sequence name you wish to find the data for. Searches based on sequence name in dicom_hdr eg frac2back, dti, pcasl
   * Options (example): DTI, MPRAGE, T2BULB
   * Default to all sequence names found for that scanid in xnat (all "matched" sequence types, unless -force_unmatched flag is set to 1)
  
