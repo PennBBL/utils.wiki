@@ -56,12 +56,14 @@ It has four main functions:
   * Default to /import/monstrum/tmp/NIFTI/ (then creates a unique directory within there, example: /import/monstrum/tmp/NIFTI/f8e70b70-2e0c-43cf-b27d-a06322a8632c)
  
 * [-scantype SCANTYPE]
-  * argument specifying which scantype you wish to find the sequence data for **IS THIS DIFFERENT THAN SEQNAME??**
+  * argument specifying which scantype you wish to find the sequence data for **HOW THIS DIFFERENT THAN SEQNAME??**
   * Options (example): DTI, MPRAGE, T2BULB
   * Default to all scantypes found for that scanid in xnat (all "matched" scantypes, unless -force_unmatched flag is set to 1)
  
 * [-sequence_id SEQUENCE_ID]
-
+  * argument specifying which sequence id you wish to find the data for. Example: 4 may correspond to MPRAGE, so if the sequence_id is set to 4 it will find the MPRAGE sequence
+  * Options (example): 1, 4, 6
+  * Default to all sequence ids found for that scanid in xnat (all "matched" sequence ids, unless -force_unmatched flag is set to 1)
  
 * [-force_unmatched FORCE_UNMATCHED] 
   * argument specifying if you wish to find sequence data from xnat even if it is flagged as "unmatched" in xnat
@@ -75,21 +77,38 @@ It has four main functions:
   * Default to all sequence names found for that scanid in xnat (all "matched" sequence types, unless -force_unmatched flag is set to 1)
  
 * [-skip_oblique SKIPOBLIQUE] 
- * argument specifying if the script should check obliqueness or not, if it checks for obliqueness and finds an oblique, it will stop processing for that sequence. Example:
+ * argument specifying if the script should stop processing for a sequence if obliqueness is found
+ * 1=yes, stop processing if oblique found; 0=no, continue processing even if oblique found
+ * Example: 
+  * -skip_oblique 1
 `Checking obliqueness 1\-1e-016\0\1e-016\0.99813479839876\-0.0610485399126
 oblique found -0.061
 Oblique Found - Stopping now on this sequence.
 `
- * 1=yes, skip oblique check; 0=no, check obliqueness 
- * Default to 0
+  * -skip_oblique 0
+`Checking obliqueness 1\-1e-016\0\1e-016\0.99813479839876\-0.0610485399126
+oblique found -0.061
+Oblique Found - Proceeding.
+`
+ * Default to 1
  
 * [-configfile CONFIGFILE]
-  * this argument speficies the full path to the configuration file you would like to use
+  * argument specifying the full path to the configuration file you would like to use
   * Options (example): /import/monstrum/Users/megq/.xnat.cfg
   * Default to the configuration file in your home directory on monstrum
  
 * [-check_existing FINDEXISTING]
-  * Default to 
+  * argument specifying if you wish the script to check for an existing nifti in xnat before processing the sequence data
+  * 1=yes, check for existing nifti; 0=no, don't check for an existing nifti
+  * Example: 
+  * -check_existing 1
+`Checking for existing Nifti - DTI sequence: 7
+Checking for an already existing nifti with scanid 009047, sequence id 7
+Downloading existing nifti with scanid 009047, sequence id 7, to /import/monstrum/conte_815814/subjects/18004_9047/7_B0map_v4_matchedFOV_m/nifti/`
+  * -check_existing 0
+`No existing Nifti - DTI sequence: 7
+Downloading Dicoms with scanid 009047, sequence id 7, to /import/monstrum/tmp/NIFTI/4fdb160c-c8ac-4385-bf6a-bf3c5b57db24/009047/7_Dicoms/`
+  * Default to 1
  
 * [-download_example_dicom DLDICOM]
   * argument specifying if you wish to download an example dicom (**WILL BE THE FIRST DICOM??**)
