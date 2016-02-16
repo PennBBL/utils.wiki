@@ -23,10 +23,10 @@ The crontab file should be in the following format:
 
 **Allowable Special Characters:** 
 
-* ***** signifies "every" or "any"  (i.e. every day of the week if in the DAYOFWEEK field)
-* **,** allows you to specify multiple options (i.e. 01,03,05 could mean January,March,June if in the MONTH field)  
-* **-** allows you to specify multiple options (i.e. 01-05 could mean January through June if in the MONTH field)  
-* ***/#** allows you to run a job at an interval (i.e. */05 could mean run the job every 5th hour of the day if in the HOUR field)  
+* * signifies "every" or "any"  (i.e. every day of the week if in the DAYOFWEEK field)
+* , allows you to specify multiple options (i.e. 01,03,05 could mean January,March,June if in the MONTH field)  
+* - allows you to specify multiple options (i.e. 01-05 could mean January through June if in the MONTH field)  
+* */# allows you to run a job at an interval (i.e. */05 could mean run the job every 5th hour of the day if in the HOUR field)  
 
 **Examples:**  
 
@@ -34,7 +34,7 @@ Run COMMAND at 8:01 pm every February 1st regardless of day of the week
 
 `01 20 01 02 * COMMAND`  
  
-Run COMMAND at every Monday through Friday at 5:00 am regardless of day of the month or month  
+Run COMMAND every Monday through Friday at 5:00 am regardless of day of the month or month  
 
 `0 05 * * 01-05 COMMAND`  
 
