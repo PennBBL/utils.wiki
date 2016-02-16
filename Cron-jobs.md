@@ -13,10 +13,16 @@ This wiki details a brief explanation of what a cron job is, how to set one up, 
 
 The crontab file should be in the following format:  
 
-`MINUTE HOUR DAYOFMONTH MONTH DAYOFWEEK COMMAND`  
+`MINUTE HOUR DAYOFMONTH MONTH DAYOFWEEK [YEAR] COMMAND`  
+
+**Fields**:  
 
 
 
+
+**Options:** 
+
+**Examples:**  
 
 
 # Useful Commands:  
@@ -25,9 +31,14 @@ The crontab file should be in the following format:
 * **crontab -e**    will let you edit the list of cronjobs you have set up (in the text editor vi)  
 * **/etc/cron.allow**  If this file exists, it must contain your username for you to use cron jobs  
 * **/etc/cron.deny** If the cron.allow file does not exist but the /etc/cron.deny file does exist then, to use cron jobs, you must not be listed in the /etc/cron.deny file  
+* You can also add something like ">> /import/monstrum/some/text/file.txt" after your scripts so that it will write any output to a file.
 
 For more information and more advanced cronjob implementation tips see [http://www.thegeekstuff.com/2009/06/15-practical-crontab-examples/](http://www.thegeekstuff.com/2009/06/15-practical-crontab-examples/)
 
+### **Notes:**
+* crontabs are machine specific, so if you set it up on leonardo, you'll need to log back into leonardo to edit it
+* The HOUR field is based on a 24-hour time system (i.e. 8:00 am = 8 but 8:00 pm = 20)  
+* Be very careful not to use the wildcard * inappropriately, you could set it to run every minute of every hour and bring the systems down  
 
 ***
 
