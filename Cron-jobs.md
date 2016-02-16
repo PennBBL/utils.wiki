@@ -11,15 +11,18 @@ This wiki details a brief explanation of what a cron job is, how to set one up, 
 
 # Syntax:  
 
-The crontab file should be in the following format:  
+The crontab file should be in the following format (all fields listed below are required):  
 
-`MINUTE HOUR DAYOFMONTH MONTH DAYOFWEEK [YEAR] COMMAND`  
+`MINUTE HOUR DAYOFMONTH MONTH DAYOFWEEK COMMAND`  
 
 **Fields**:  
 
-
-
-
+* **MINUTE** = the minute of the hour (options: 0-59)   
+* **HOUR** = the hour of the day (options: 0-23)  
+* **DAYOFMONTH** = the day of the month (options: 1-31)  
+* **MONTH** = the month of the year (options: 1-12 or JAN-DEC)    
+* **DAYOFWEEK** = the day of the week (options: 0-6 or SUN-SAT)   
+* **COMMAND** = the command you wish to run    
 
 **Allowable Special Characters:** 
 
@@ -30,19 +33,16 @@ The crontab file should be in the following format:
 
 **Examples:**  
 
-Run COMMAND at 8:01 pm every February 1st regardless of day of the week  
-
+* Run COMMAND at 8:01 pm every February 1st regardless of day of the week  
 `01 20 01 02 * COMMAND`  
  
-Run COMMAND every Monday through Friday at 5:00 am regardless of day of the month or month  
-
+* Run COMMAND every Monday through Friday at 5:00 am regardless of day of the month or month  
 `0 05 * * 01-05 COMMAND`  
 
-Run COMMAND only Monday and Friday at 5:00 am regardless of day of the month or month  
+* Run COMMAND only Monday and Friday at 5:00 am in January regardless of day of the month 
+`0 05 * JAN 01,05 COMMAND`  
 
-`0 05 * * 01,05 COMMAND`  
-
-Run COMMAND every 5 hours regardless of day of the month, month, or day of the week  
+* Run COMMAND every 5 hours regardless of day of the month, month, or day of the week  
 `0 */5 * * * COMMAND`
 
 # Useful Commands:  
