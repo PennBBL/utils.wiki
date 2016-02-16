@@ -35,7 +35,7 @@ The crontab file should be in the following format:
 
 For more information and more advanced cronjob implementation tips see [http://www.thegeekstuff.com/2009/06/15-practical-crontab-examples/](http://www.thegeekstuff.com/2009/06/15-practical-crontab-examples/)
 
-### **Notes:**
+# **Notes:**
 * crontabs are machine specific, so if you set it up on leonardo, you'll need to log back into leonardo to edit it
 * The HOUR field is based on a 24-hour time system (i.e. 8:00 am = 8 but 8:00 pm = 20)  
 * Be very careful not to use the wildcard * inappropriately, you could set it to run every minute of every hour and bring the systems down  
