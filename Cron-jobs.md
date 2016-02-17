@@ -67,7 +67,17 @@ For more information and more advanced cronjob implementation tips see [http://w
 
 # Steps (Example):  
 
-1) 
+1) Open a new file with your preferred text editor and input the commands you wish to run as a cronjob  
+
+`gedit onm_crontab.txt`  
+
+    MAILTO=""  
+
+    #run ONM dowload script every Monday through Saturday night at 1:00am   
+    0 01 * * 01-06 /import/monstrum/ONM/scripts/pre_processing/download_v2.0.sh  
+
+    #run ONM B0 calculation script every Monday through Friday night at 1:00am   
+    0 01 * * 01-05 /import/monstrum/ONM/scripts/B0/calculate_B0_onm.sh  
 
 2)  
 
