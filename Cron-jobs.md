@@ -51,8 +51,7 @@ The cronjob should be in the following format (all fields listed below are requi
 * **crontab -e**    will let you edit the list of cronjobs you have set up (in the text editor vi)  
 * **/etc/cron.allow**  If this file exists, it must contain your username for you to use cron jobs  
 * **/etc/cron.deny** If the cron.allow file does not exist but the /etc/cron.deny file does exist then, to use cron jobs, you must not be listed in the /etc/cron.deny file  
-* You can also add something like ">> /import/monstrum/some/text/file.txt" after your scripts so that it will write any output to a file.
-* Since you are running your script as a scheduled task, there will be nobody there to view its output. By default, cron will send any output from the script in an email to you, if it knows your email address. 
+* **">> /import/monstrum/some/text/file.txt"** sending your script to a file like this will send any output from the script into that file
 * **MAILTO=email@example.com** will have the cronjob e-mail you output from the script to the e-mail you specify
 * **MAILTO=""**  will stop the cronjob from sending you output e-mails
 * **>/dev/null** sending your script to this command will silence all "normal" output from the script and only send you error messages
