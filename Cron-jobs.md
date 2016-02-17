@@ -5,7 +5,7 @@ This wiki details a brief explanation of what a cron job is, how to set one up, 
 # Overview:  
 
 * The software utility Cron is a time-based job scheduler in Unix-like computer operating systems. People who set up and maintain software environments use cron to schedule jobs (commands or shell scripts) to run periodically at fixed times, dates, or intervals. 
-* Fun fact: The origin of the name cron is from the Greek word for time, χρόνος (chronos) 
+* Fun fact: The origin of the name cron is said to be from the Greek word for time, χρόνος (chronos) 
 * Cron is driven by a crontab (cron table) file, which is a configuration file that specifies shell commands to run periodically on a given schedule. 
 * Each line of a crontab file represents a job, and is composed of a CRON expression, followed by a shell command to execute the job you wish to run at the specified time interval.  
 
