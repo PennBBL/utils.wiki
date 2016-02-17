@@ -11,7 +11,7 @@ This wiki details a brief explanation of what a cron job is, how to set one up, 
 
 # Syntax:  
 
-The crontab file should be in the following format (all fields listed below are required):  
+The cronjob should be in the following format (all fields listed below are required):  
 
 `MINUTE HOUR DAYOFMONTH MONTH DAYOFWEEK COMMAND`  
 
