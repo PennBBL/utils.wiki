@@ -1,6 +1,6 @@
 # Motivation:  
 
-This wiki details a brief explanation of what a cron job is, how to set one up, and includes an example of a cron job set up to run dicom2nifti.py every night. 
+This wiki details a brief explanation of what a cron job is, how to set one up and troubleshoot, and includes an example of a cron job
 
 # Overview:  
 
