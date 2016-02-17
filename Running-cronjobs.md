@@ -48,7 +48,8 @@ The cronjob should be in the following format (all fields listed below are requi
 # Useful Commands:  
 
 * **crontab -l**    will show you all the cronjobs you have running on a certain machine
-* **crontab -e**    will let you edit the list of cronjobs you have set up (in the text editor vi)  
+* **crontab -e**    will let you edit the list of cronjobs you have set up (in the text editor vi) 
+* **crontab -r**    will remove your existing cronjobs
 * **/etc/cron.allow**  If this file exists, it must contain your username for you to use cron jobs  
 * **/etc/cron.deny** If the cron.allow file does not exist but the /etc/cron.deny file does exist then, to use cron jobs, you must not be listed in the /etc/cron.deny file  
 * **">> /import/monstrum/some/text/file.txt"** sending your script to a file like this will send any output from the script into that file
@@ -79,6 +80,25 @@ For more information and more advanced cronjob implementation tips see [http://w
     #run ONM B0 calculation script every Monday through Friday night at 1:00am   
     0 01 * * 01-05 /import/monstrum/ONM/scripts/B0/calculate_B0_onm.sh  
 
-2)  
+2)  cd into the directory where you saved your crontab.txt file and install the cronjob  
 
+    cd /import/monstrum/ONM/scripts/  
+    crontab onm_crontab.txt  
+
+3) If you received no output to the screen, the crontab should have been installed correctly, check this by running  
+
+`crontab -l`  
+
+If it worked you should see your scheduled cronjobs print to the screen
+
+
+***
+
+# Troubleshooting Common Errors:  
+
+If you received an error message when you used "crontab crontab.txt", you probably made a mistake creating your crontab file. Below are some common errors and ways to fix them.
+
+* You split your schedule/command line into more than one line. Every scheduled task must fit into a single line. Do not allow your text editor to wrap it to another line. Switch off the word wrap feature in your editor if it has one.  
+* You did not end your file in a new line. That is, you failed to hit the ENTER (or RETURN) key after your last command line in the crontab.txt file.  
+* You used a word processor to create your crontab file. If the editor you were using allows you to do things like underline text, make nice bullet points, or do anything fancy besides typing raw text, you're probably using the wrong program.  
 
