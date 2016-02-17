@@ -29,7 +29,7 @@ The crontab file should be in the following format (all fields listed below are 
 * *       signifies "every" or "any"  (i.e. every day of the week)  
 * ,       allows you to specify multiple options (i.e. 01,03,05 could mean January,March,June)  
 * -       allows you to specify multiple options (i.e. 01-05 could mean January through June)  
-* */#     allows you to run a job at an interval (i.e. */05 could mean run the job every 5th hour)  
+* */#     allows you to run a job at an interval (i.e. */05 could mean run the job every 5 hours)  
 
 **Examples:**  
 
