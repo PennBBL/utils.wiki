@@ -63,6 +63,8 @@ For more information and more advanced cronjob implementation tips see [http://w
 * crontabs are machine specific, so if you set it up on leonardo, you'll need to log back into leonardo to edit it
 * The HOUR field is based on a 24-hour time system (i.e. 8:00 am = 8 but 8:00 pm = 20)  
 * Be very careful not to use the wildcard * inappropriately, you could set it to run every minute of every hour and bring the systems down  
+* You may need to source your bashrc file before running
+* Make sure to test your cronjobs by running during work hours first (when you can check), before setting to your desired timing interval
 
 ***
 
