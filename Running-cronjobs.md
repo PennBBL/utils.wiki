@@ -75,10 +75,10 @@ For more information and more advanced cronjob implementation tips see [http://w
     MAILTO=""  
 
     #run ONM dowload script every Monday through Saturday night at 1:00am   
-    0 01 * * 01-06 /import/monstrum/ONM/scripts/pre_processing/download_v2.0.sh  
+    0 1 * * 1-6 /import/monstrum/ONM/scripts/pre_processing/download_v2.0.sh  
 
     #run ONM B0 calculation script every Monday through Friday night at 1:00am   
-    0 01 * * 01-05 /import/monstrum/ONM/scripts/B0/calculate_B0_onm.sh  
+    0 1 * * 1-5 /import/monstrum/ONM/scripts/B0/calculate_B0_onm.sh  
 
 2)  cd into the directory where you saved your crontab.txt file and install the cronjob  
 
