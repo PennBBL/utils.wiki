@@ -134,3 +134,28 @@ Downloading Dicoms with scanid 009047, sequence id 7, to /import/monstrum/tmp/NI
   * Default to not show version
   * **Note:** if you use the flag -version, the script will not actually run, it will simply print out the version number to your screen
 
+###**Example:**  
+
+Downloading one subject (all matched sequences, all dicoms, download and upload)
+
+    /import/monstrum/BBL_scripts/dicoms2nifti.py -scanid 9686 -download_dicoms 1 -download 1 -upload 1 -outdir /import/monstrum/ONM/subjects/  
+
+Downloading multiple subjects (only MPRAGE, including unmatched MPRAGE sequences, download and upload) 
+
+    #scanid_list.txt contains a list of scanids you wish to download
+    subjects=/import/monstrum/Users/megq/scanid_list.txt  
+
+    #loop through scanid_list.txt (i.e. through subjects) and get scanid as a variable called "scanid"  
+    for i in `cat $subjects`; do  
+    scanid=`echo $i`  
+    
+    #download MPRAGE data for each subject  
+    /import/monstrum/BBL_scripts/dicoms2nifti.py -scanid $scanid -download 1 -upload 1 -outdir /import/monstrum/ONM/subjects/ -force_unmatched 1 -seqname MPRAGE  
+
+   #end loop through subjects  
+   done  
+
+
+
+    
+
