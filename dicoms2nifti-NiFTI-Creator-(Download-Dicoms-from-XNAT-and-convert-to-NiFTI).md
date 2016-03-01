@@ -152,8 +152,8 @@ Downloading multiple subjects (only MPRAGE, including unmatched MPRAGE sequences
     #download MPRAGE data for each subject  
     /import/monstrum/BBL_scripts/dicoms2nifti.py -scanid $scanid -download 1 -upload 1 -outdir /import/monstrum/ONM/subjects/ -force_unmatched 1 -seqname MPRAGE  
 
-   #end loop through subjects  
-   done  
+    #end loop through subjects  
+    done  
 
 
 
