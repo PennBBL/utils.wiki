@@ -4,7 +4,7 @@ Purpose is to run when scans are checked in XNAT and produce meanrelrms, tsnr2, 
 Can be run manually if for some reason XNAT does not run it automatically.
 
 
-SCRIPT MUST BE RUN ON XNAT! 
+SCRIPT MUST BE RUN ON XNAT! If you need a file to store your xnat credentials (~/.xnat-localhost.cfg) please see the Create XNAT Login Configuration File for scripting link
 
 To Run (an example):
 
