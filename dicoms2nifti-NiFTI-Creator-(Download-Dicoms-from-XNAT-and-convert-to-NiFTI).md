@@ -1,6 +1,6 @@
 ###**Motivation:** 
 
-The original dicoms2nifti.py script created by Mark Elliott and Chad Jackson serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
+The original dicoms2nifti.py script created by Chad Jackson serves as a tool for interaction between monstrum and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on monstrum (within the parameters specified). 
 
 ###**Script Overview (version 3.0):**
 
