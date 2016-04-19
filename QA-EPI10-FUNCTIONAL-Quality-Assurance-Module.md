@@ -8,10 +8,10 @@ SCRIPT MUST BE RUN ON XNAT! If you need a file to store your xnat credentials (~
 
 To Run (an example):
 
-ssh username@xnat.uphs.upenn.edu
+    ssh username@xnat.uphs.upenn.edu
 
 
-/import/monstrum/xnat/pipeline/catalog/bbl/resource/download_sessions_by_date_and_process_epi.py -configfile ~/.xnat-localhost.cfg -project EONS3_810336 -session 010036 -download 1 -daysago 9999 -process 1 -matched 1 -out /import/monstrum/tmp/epi10  -configname epi10 -minreps 23 -dummy 0
+    /import/monstrum/xnat/pipeline/catalog/bbl/resource/download_sessions_by_date_and_process_epi.py -configfile ~/.xnat-localhost.cfg -project EONS3_810336 -session 010036 -download 1 -daysago 9999 -process 1 -matched 1 -out /import/monstrum/tmp/epi10  -configname epi10 -minreps 23 -dummy 0
 
 
 Variables to update from above are:
