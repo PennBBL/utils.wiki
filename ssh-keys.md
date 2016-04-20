@@ -2,6 +2,5 @@ As an alternative to transferring data among your devices and github over https,
 
 [How to generate your SSH key](https://help.github.com/articles/generating-an-ssh-key/)
 
-![github ssh](/utils/imgs/ssh-keys.png?raw=true)
-
+![github ssh](https://github.com/PennBBL/utils/blob/master/imgs/ssh-keys.png)
 
