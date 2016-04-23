@@ -1,6 +1,6 @@
 ###Useful resources for those who join BBL as a new analyst, student, or post-doc.  
 
-In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   Github is of course critical for code maintenance and documentation via wikis.  
+In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   Github is of course critical for code maintenance and documentation via wikis.  I have heard good things about software carpentry workshops, if one is being offered soon/nearby (http://software-carpentry.org/workshops/).
 
  
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
@@ -15,6 +15,7 @@ http://mywiki.wooledge.org/BashGuide
 
 http://steve-parker.org/sh/intro.shtml
 
+http://swcarpentry.github.io/shell-novice/
 
 #R
 
@@ -28,6 +29,9 @@ http://swirlstats.com/
 
 O'Riley CodeSchool: Haven't used it, but good reviews on the web
 http://tryr.codeschool.com/
+
+#SW Carpentry: quite popular, widely taught
+http://swcarpentry.github.io/r-novice-inflammation/
 
 QuickR: a good, if overly concise website
 http://www.statmethods.net/
@@ -63,5 +67,5 @@ Also check out egenn's excellent presentation here:
 
 https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf
 
-
+http://swcarpentry.github.io/git-novice/
 
