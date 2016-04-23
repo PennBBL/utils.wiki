@@ -45,6 +45,9 @@ http://swirlstats.com/
 O'Riley CodeSchool: Haven't used it, but good reviews on the web
 http://tryr.codeschool.com/
 
+R markdown: a great tool for making R output into a nice, reproducible product
+http://rmarkdown.rstudio.com/
+
 SW Carpentry: widespread, per report can be useful
 http://swcarpentry.github.io/r-novice-inflammation/
 
