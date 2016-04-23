@@ -1,6 +1,6 @@
 ###Useful resources for those who join BBL as a new analyst, student, or post-doc.  
 
-In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   
+In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   Github is of course critical for code maintenance and documentation via wikis.  
 
  
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
@@ -55,8 +55,13 @@ This is a great package, that we use more and more.  It is likely that many pipe
 http://stnava.github.io/ANTsR/
 
 
+#GitHub
+There are lots of good ones out there, see the list here:
+https://help.github.com/articles/good-resources-for-learning-git-and-github/
 
+Also check out egenn's excellent presentation here:
 
+https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf
 
 
 
