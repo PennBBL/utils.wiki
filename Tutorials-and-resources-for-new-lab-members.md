@@ -1,12 +1,12 @@
 ###Useful resources for those who join BBL as a new analyst, student, or post-doc.  
 
-In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   Github is of course critical for code maintenance and documentation via wikis; analysis team communication occurs on slack (preferred over email)  I have heard good things about software carpentry workshops, if one is being offered soon/nearby (http://software-carpentry.org/workshops/).  
+In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   Github is of course critical for code maintenance and documentation via wikis; analysis team communication occurs on Slack.  I have heard good things about software carpentry workshops, if one is being offered soon/nearby (http://software-carpentry.org/workshops/).  
 
  
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
 
-#SLACK
-Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.   Ask for TDS to invite you.
+#Slack
+Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.  This is preferred over email so all communication is public and others can benefit from shared knoweldge. Ask for TDS to invite you.
 
 
 #GitHub
