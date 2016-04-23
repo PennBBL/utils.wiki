@@ -1,16 +1,62 @@
 ###Useful resources for those who join BBL as a new analyst, student, or post-doc.  
 
+In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with bash, R, FSL (for fMRI), ANTs (for registration), and ANTsR.   
+
+ 
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
 
 #BASH
 
-Bash scripting remains central to nearly all image processing.
+Bash scripting remains central to nearly all image processing and data organization on the filesystem.
 
 Here are some tutorials which are well reviewed on the web (see http://wiki.bash-hackers.org/scripting/tutoriallist)
 
 http://mywiki.wooledge.org/BashGuide
 
 http://steve-parker.org/sh/intro.shtml
+
+
+#R
+
+Increasingly we try to do all of our data analysis in R.
+
+R studio: a great front-end for R; tends to be most useful on your local machine not on the cluster.
+https://www.rstudio.com/
+
+SWIRL: R tutorials within R studio; many students swear by it
+http://swirlstats.com/
+
+O'Riley CodeSchool: Haven't used it, but good reviews on the web
+http://tryr.codeschool.com/
+
+QuickR: a good, if overly concise website
+http://www.statmethods.net/
+
+Cookbook for R:  particularly useful for plotting examples
+http://www.cookbook-r.com
+
+
+#FSL
+
+FSL has an excellent wiki:
+http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
+
+Also good to search their listserv with questions:
+https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=fsl%20listserv
+
+
+#ANTs
+The documentation on ANTs is a bit more spotty, but improving.  
+http://stnava.github.io/ANTs/
+
+
+#ANTsR
+This is a great package, that we use more and more.  It is likely that many pipelines will be absorbed under this umbrella in the future.
+http://stnava.github.io/ANTsR/
+
+
+
+
 
 
 
