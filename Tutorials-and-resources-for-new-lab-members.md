@@ -30,7 +30,7 @@ http://swirlstats.com/
 O'Riley CodeSchool: Haven't used it, but good reviews on the web
 http://tryr.codeschool.com/
 
-#SW Carpentry: quite popular, widely taught
+SW Carpentry: widespread, per report can be useful
 http://swcarpentry.github.io/r-novice-inflammation/
 
 QuickR: a good, if overly concise website
