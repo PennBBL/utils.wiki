@@ -53,16 +53,19 @@ Dicoms2nifti_v4.3.py is a wrapper for Mark Elliott's sequeunce2nifti.sh (and dic
 
 This latest script will run automatically from XNAT in the following way if qluxtype is setup correctly as one of the above options--
 
-/import/speedy/scripts/bin/dicoms2nifti_v4.3.py -auto 1 -outdir /import/monstrum/study/subjects -scanid XXXX 
+
+     /import/speedy/scripts/bin/dicoms2nifti_v4.3.py -auto 1 -outdir /import/monstrum/study/subjects -scanid XXXX 
 
 
 Also, a CD can be converted in the following manner:
 
-/import/speedy/scripts/bin/dicoms2nifti_v4.3.py -manual 1 -manualdir /Volumes/CDXXXXX -outdir /import/monstrum/study/subjects/CDXXXXX
+
+     /import/speedy/scripts/bin/dicoms2nifti_v4.3.py -manual 1 -manualdir /Volumes/CDXXXXX -outdir /import/monstrum/study/subjects/CDXXXXX
 
 A directory with a single sequence can be converted as follows:
 
-/import/speedy/scripts/bin/dicoms2nifti_v4.3.py -localdicoms1 *.dcm -typeme STRUCTURAL_RPI -outname XXXX_sequence.nii
+
+     /import/speedy/scripts/bin/dicoms2nifti_v4.3.py -localdicoms1 *.dcm -typeme STRUCTURAL_RPI -outname XXXX_sequence.nii
 
   
      #The output directory structure is currently (when given /tmp):
