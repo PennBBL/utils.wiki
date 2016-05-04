@@ -72,3 +72,12 @@ A directory with a single sequence can be converted as follows:
      /tmp/126837_5544/11_DTI_2x32_35/nifti
      /tmp/126837_5544/11_DTI_2x32_35/dicoms
      ....
+     
+     If dicoms2nifti_v4.3.py does not run using the auto flag from XNAT is is likely the the qluxtype is set incorrectly. You can check the qluxtype using xnat_find_sequence.py $seqeuncename $scanid for example:
+     xnat_find_sequence.py mprage 005544 returns:
+     005544,126837,mprage,STRUCTURAL
+     where STRUCTURAL is the qluxtype of the sequence named 'mprage'
+  
+     If you encounter an incorrect qluxtype which doesnt match one of the above for a relevant data type, send a message to the XNAT admin
+
+
