@@ -92,13 +92,13 @@ See these other options, including the -upload flag to push niftis back into XNA
             [-manualdir MANUALDIR] [-exampledicomonly EXAMPLEDICOMONLY]
             [-check_existing CHECK_EXISTING] [-version]
 
-Python Pipeline Dicoms 2 Processed NiFti Action Script
+     Python Pipeline Dicoms 2 Processed NiFti Action Script
 
-optional arguments:
+     optional arguments:
   -h, --help            show this help message and exit
   -version              show program's version number and exit
 
-Optional:
+     Optional:
   -localdicoms1 LOCALDICOM1 [LOCALDICOM1 ...]
                         Specify first local dicom in dir to Convert using ME script
   -localdicoms2 LOCALDICOM2 [LOCALDICOM2 ...]
