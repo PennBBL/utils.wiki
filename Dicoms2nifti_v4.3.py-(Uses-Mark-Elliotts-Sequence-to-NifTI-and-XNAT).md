@@ -78,6 +78,6 @@ A directory with a single sequence can be converted as follows:
      005544,126837,mprage,STRUCTURAL
      where STRUCTURAL is the qluxtype of the sequence named 'mprage'
   
-     If you encounter an incorrect qluxtype which doesnt match one of the above for a relevant data type, send a message to the XNAT admin
+     If you encounter an incorrect qluxtype which doesnt match one of the above for a relevant data type, send a message to the XNAT admin as it is an easy fix using a previously developed script (xnat_change_qluxtype.py)
 
 
