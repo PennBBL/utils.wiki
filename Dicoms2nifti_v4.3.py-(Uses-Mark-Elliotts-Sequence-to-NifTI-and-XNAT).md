@@ -1,5 +1,7 @@
 Basic usage:
 Dicoms2nifti_v4.3.py is a wrapper for Mark Elliott's sequeunce2nifti.sh (and dicom2nifti.sh) It takes dicoms from XNAT, downloads them, and passes them to sequence2nifti based on the qluxtype in the sequence. Qluxtype is setup by Karthik during the initial Project creation in XNAT. The Qluxtype options are (the words in all CAPS followed by a ) ):
+    
+
     # Call special script. NOTE: expects dicom files from BOTH series created by this sequence!
     B0MAP)                      cmd="${EXECDIR}dico_b0calc_v3.sh $comment -Samx2 $outfile $@"  ;;
     B0MAP_RPI)                  cmd="${EXECDIR}dico_b0calc_v3.sh $comment -FSamx2 $outfile $@" ;;
