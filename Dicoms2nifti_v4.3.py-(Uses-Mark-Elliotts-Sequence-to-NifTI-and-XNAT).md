@@ -136,3 +136,16 @@ See these other options, including the -upload flag to push niftis back into XNA
                         Leave only 1 example dicom behind instead of all dicoms. Default: 1
     -check_existing CHECK_EXISTING
                         Check for existing nifti? 1 for yes, 2 for no. This is only useful with -auto flag. Default: 1
+
+
+    If you need to write a query to find all the qluxtype, scanid, project, qluxname pairings you can write a script like this to query:
+    import sys
+    from pyxnat import Interface
+    central = Interface(config='/import/monstrum/Users/chadtj/.xnat.cfg')
+    F = central.select('xnat:mrSessionData',['xnat:mrSessionData/SESSION_ID','xnat:mrSessionData/PROJECT','xnat:mrSessionData/SUBJECT_ID','xnat:mrSessionData/INSERT_USER','xnat:mrSessionData/DATE']).where([('xnat:mrSessionData/PROJECT', 'LIKE', '%NODRA%'),'OR',('xnat:mrSessionData/PROJECT', 'LIKE', '%FNDM%'),'OR',('xnat:mrSessionData/PROJECT', 'LIKE', '%DAY2%'),'OR'])
+    for line in F:
+	     Y = line.get('session_id')
+             R = central.select('bbl:Sequence',['bbl:Sequence/QLUX_QLUXNAME','bbl:Sequence/SUBJECT_ID','bbl:Sequence/imageSession_ID', \
+	'bbl:Sequence/EXPT_ID','bbl:Sequence/QLUX_QLUXTYPE','bbl:Sequence/PROTOCOL', 'bbl:Sequence/PROJECT','bbl:Sequence/MR_SERIESDESCRIPTION']).where([('bbl:Sequence/imageSession_ID','=',str(Y)),'AND'])
+	for line2 in R:
+		print line2.get('session_id')+","+line2.get('qlux_qluxname')+','+line2.get('qlux_qluxtype')  
