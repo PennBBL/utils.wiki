@@ -80,4 +80,59 @@ A directory with a single sequence can be converted as follows:
   
      If you encounter an incorrect qluxtype which doesnt match one of the above for a relevant data type, send a message to the XNAT admin as it is an easy fix using a previously developed script (xnat_change_qluxtype.py)
 
+See these other options, including the -upload flag to push niftis back into XNAT:
 
+     chadtj@link:~% dicoms2nifti_v4.3.py -h
+     usage: tool [-h] [-localdicoms1 LOCALDICOM1 [LOCALDICOM1 ...]]
+            [-localdicoms2 LOCALDICOM2 [LOCALDICOM2 ...]]
+            [-organize_only ORGANIZE_ONLY] [-outname OUTNAME] [-typeme TYPEME]
+            [-scanid SCANID] [-outdir OUTDIR] [-configfile CONFIGFILE]
+            [-forceme FORCEME] [-daysago DAYSAGO] [-auto AUTO]
+            [-upload UPLOAD] [-manual MANUAL] [-autotype AUTOTYPE]
+            [-manualdir MANUALDIR] [-exampledicomonly EXAMPLEDICOMONLY]
+            [-check_existing CHECK_EXISTING] [-version]
+
+Python Pipeline Dicoms 2 Processed NiFti Action Script
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -version              show program's version number and exit
+
+Optional:
+  -localdicoms1 LOCALDICOM1 [LOCALDICOM1 ...]
+                        Specify first local dicom in dir to Convert using ME script
+  -localdicoms2 LOCALDICOM2 [LOCALDICOM2 ...]
+                        Specify second local dicom in dir to Convert using ME script
+  -organize_only ORGANIZE_ONLY
+                        Organize and quit. Only used with manual, manualdir, and outdir flag
+  -outname OUTNAME      Specify output nifti name for ME script
+  -typeme TYPEME        ME script local dicoms type:
+                        B0MAP           Convert b0map (NOTE: expects dicoms from 2 series!)    
+                        B0MAP_RPI       Convert b0map, force RPI result    
+                        BOLD            Convert BOLD data, preserving obliqueness if any    
+                        BOLD_RPI        Convert BOLD data, force RPI result    
+                        BOLD_DEOBLIQUE  Convert BOLD data, deobliquing if needed    
+                        DTI             Convert DTI data, extract bvals & bvecs    
+                        DTI_CONCAT      Convert DTI data from multiple series, concatenating 4D Nifti + bvec and bval files    
+                        DTI_OBLIQUE     Convert DTI data, extract bvals & bvecs, preserve obliqueness if any    
+                        DWI             Convert DWI data (e.g. non-mosaic"d 3-scan trace)    
+                        NAV_MPRAGE      Convert the navigator series from moco_mprage    
+                        PCASL           Convert pCASL data    
+                        PCASL_RPI       Convert pCASL data, force RPI result    
+                        STRUCTURAL      Convert Structural data (e.g. MPRAGE)    
+                        STRUCTURAL_RPI  Convert Structural data and force result to be RPI
+  -scanid SCANID        MR Session (ScanID) of the Dicoms to Convert
+  -outdir OUTDIR        Name of the output directory if downloading the NiFTi
+  -configfile CONFIGFILE
+                        Enter path to your XNAT config file if desired.
+  -forceme FORCEME      Force Mark Elliott style conversion. See options above to specify typeme
+  -daysago DAYSAGO      Get scans from past X days, requires auto
+  -auto AUTO            Use Qluxtype from XNAT to do local style dicom2nifti conversion. Requires Scanid, outdir
+  -upload UPLOAD        Should this NifTi be uploaded into XNAT? 1 to upload, 0 to keep locally. Default: 0
+  -manual MANUAL        Manually Sort through a directory or CD and process niftis, manualdir required. Default: 0
+  -autotype AUTOTYPE    Specify type of scan by searching qluxname. Default: 0
+  -manualdir MANUALDIR  Directory to manually process dicoms through. Default: 0
+  -exampledicomonly EXAMPLEDICOMONLY
+                        Leave only 1 example dicom behind instead of all dicoms. Default: 1
+  -check_existing CHECK_EXISTING
+                        Check for existing nifti? 1 for yes, 2 for no. This is only useful with -auto flag. Default: 1
