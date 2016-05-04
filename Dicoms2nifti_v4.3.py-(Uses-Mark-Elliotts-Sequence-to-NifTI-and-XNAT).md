@@ -64,7 +64,8 @@ A directory with a single sequence can be converted as follows:
 
 /import/speedy/scripts/bin/dicoms2nifti_v4.3.py -localdicoms1 *.dcm -typeme STRUCTURAL_RPI -outname XXXX_sequence.nii
 
-   #The output directory structure is currently (when given /tmp):
+  
+     #The output directory structure is currently (when given /tmp):
      /tmp/126837_5544/11_DTI_2x32_35/nifti
      /tmp/126837_5544/11_DTI_2x32_35/dicoms
      ....
