@@ -61,6 +61,7 @@ http://www.cookbook-r.com
 
 Jupyter is an interactive development environment that conveniently keeps your input and output in the same block that you can rearrange in a notebook format. You can share the notebook with other people for reproducible research, in addition to exporting it as .pdf, .html, .md,. etc. Jupyter was first developed for Python, but now supports 40+ languages (including R) via kernels.
 http://jupyter.org/
+
 https://www.continuum.io/blog/developer/jupyter-and-conda-r
 
 
