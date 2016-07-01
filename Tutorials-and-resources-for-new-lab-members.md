@@ -23,13 +23,13 @@ Also [here](http://swcarpentry.github.io/git-novice/)
 
 Bash scripting remains central to nearly all image processing and data organization on the filesystem.
 
-Here are some tutorials which are well reviewed on the web (see http://wiki.bash-hackers.org/scripting/tutoriallist)
+Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/scripting/tutoriallist) on the web:
 
-http://mywiki.wooledge.org/BashGuide
+* [BashGuide](http://mywiki.wooledge.org/BashGuide)
 
-http://steve-parker.org/sh/intro.shtml
+* [Steve-Parker](http://steve-parker.org/sh/intro.shtml)
 
-http://swcarpentry.github.io/shell-novice/
+* [SWcarpentry](http://swcarpentry.github.io/shell-novice/)
 
 #R <img src=https://www.rstudio.com/wp-content/uploads/2014/06/RStudio-Ball.png width="48">
 
