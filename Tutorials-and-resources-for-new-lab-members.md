@@ -9,7 +9,7 @@ Please add to this page as you use it! Please offer comments and suggest alterna
 Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.  This is preferred over email so all communication is public and others can benefit from shared knowledge. Ask for TDS to invite you.
 
 
-#GitHub ![alt text](https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png=100x)
+#GitHub <img src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png" width="48">
 There are lots of good ones out there.  Ask for an invite to the BBL's private repos.  For tutorials, see the list here:
 https://help.github.com/articles/good-resources-for-learning-git-and-github/
 
