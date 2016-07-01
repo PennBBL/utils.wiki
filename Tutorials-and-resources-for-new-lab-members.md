@@ -36,23 +36,23 @@ Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/s
 Increasingly we try to do all of our data analysis in R.
 
 1. IDE's
-..+ [R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
-..+  [Jupyter](#Jupyter)
+  *[R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
+  *  [Jupyter](#Jupyter)
 
 2. Tutorials
-..+ [SWIRL](http://swirlstats.com/): R tutorials within R studio; many students swear by it
+  + [SWIRL](http://swirlstats.com/): R tutorials within R studio; many students swear by it
 
-..+ [O'Riley CodeSchool](http://tryr.codeschool.com/): Haven't used it, but good reviews on the web
+  + [O'Riley CodeSchool](http://tryr.codeschool.com/): Haven't used it, but good reviews on the web
 
-..+ [SW Carpentry](http://swcarpentry.github.io/r-novice-inflammation/): widespread, per report can be useful
+  + [SW Carpentry](http://swcarpentry.github.io/r-novice-inflammation/): widespread, per report can be useful
 
-..+ [QuickR](http://www.statmethods.net/): a good, if overly concise website
+  + [QuickR](http://www.statmethods.net/): a good, if overly concise website
 
-..+ [Cookbook for R](http://www.cookbook-r.com):  particularly useful for plotting examples
+  + [Cookbook for R](http://www.cookbook-r.com):  particularly useful for plotting examples
 
 3. R-related tools
-..+ [R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
-..+ [Shiny](http://shiny.rstudio.com/): a great tool for making interactive web applications of graphs
+  + [R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
+  + [Shiny](http://shiny.rstudio.com/): a great tool for making interactive web applications of graphs
 
 #Jupyter<a name="Jupyter"></a> <img src=https://raw.githubusercontent.com/jupyter/design/master/logo/png-2x/jupyter-sq-text-left.png width="48">
 
