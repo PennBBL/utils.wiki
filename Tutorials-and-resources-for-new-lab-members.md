@@ -63,7 +63,7 @@ http://www.cookbook-r.com
 
 [Set up Jupyter and R](https://www.continuum.io/blog/developer/jupyter-and-conda-r)
 
-R kernel for Jupyter: https://irkernel.github.io/
+[R kernel for Jupyter](https://irkernel.github.io/)
 
 
 #FSL
