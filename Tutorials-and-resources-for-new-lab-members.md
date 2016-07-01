@@ -66,7 +66,7 @@ http://www.cookbook-r.com
 [R kernel for Jupyter](https://irkernel.github.io/)
 
  
-#FSL <img src=https://www.ndcn.ox.ac.uk/images/fmrib-carousel-images/fsl-is-a-comprehensive-set-of-analysis-tools-for-fmri-mri-and-dti-images/@@images/image/slide width="48">
+#FSL <img src=https://www.ndcn.ox.ac.uk/images/fmrib-carousel-images/fsl-is-a-comprehensive-set-of-analysis-tools-for-fmri-mri-and-dti-images/@@images/image/slide width="58">
 
 FSL has an excellent wiki:
 http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
