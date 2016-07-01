@@ -35,21 +35,25 @@ Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/s
 
 Increasingly we try to do all of our data analysis in R.
 
-[R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
+* IDE's
++ [R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
++ [Jupyter](#Jupyter)
 
-[SWIRL](http://swirlstats.com/): R tutorials within R studio; many students swear by it
+*Tutorials
++[SWIRL](http://swirlstats.com/): R tutorials within R studio; many students swear by it
 
-[O'Riley CodeSchool](http://tryr.codeschool.com/): Haven't used it, but good reviews on the web
++[O'Riley CodeSchool](http://tryr.codeschool.com/): Haven't used it, but good reviews on the web
 
-[R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
++[SW Carpentry](http://swcarpentry.github.io/r-novice-inflammation/): widespread, per report can be useful
 
-[SW Carpentry](http://swcarpentry.github.io/r-novice-inflammation/): widespread, per report can be useful
++[QuickR](http://www.statmethods.net/): a good, if overly concise website
 
-[QuickR](http://www.statmethods.net/): a good, if overly concise website
++[Cookbook for R](http://www.cookbook-r.com):  particularly useful for plotting examples
 
-[Cookbook for R](http://www.cookbook-r.com):  particularly useful for plotting examples
+*R-related tools
++[R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
 
-#Jupyter <img src=https://raw.githubusercontent.com/jupyter/design/master/logo/png-2x/jupyter-sq-text-left.png width="48">
+#Jupyter<a name="Jupyter"></a> <img src=https://raw.githubusercontent.com/jupyter/design/master/logo/png-2x/jupyter-sq-text-left.png width="48">
 
 [Jupyter](http://jupyter.org/) is an interactive development environment that conveniently keeps your input and output in the same block that you can rearrange in a notebook format. You can share the notebook with other people for reproducible research, in addition to exporting it as .pdf, .html, .md,. etc. Jupyter was first developed for Python, but now supports 40+ languages (including R) via kernels.
 
