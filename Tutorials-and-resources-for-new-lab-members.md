@@ -64,6 +64,8 @@ http://jupyter.org/
 
 https://www.continuum.io/blog/developer/jupyter-and-conda-r
 
+https://irkernel.github.io/
+
 
 #FSL
 
