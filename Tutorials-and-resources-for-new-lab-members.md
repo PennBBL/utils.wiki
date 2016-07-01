@@ -20,7 +20,7 @@ https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf
 http://swcarpentry.github.io/git-novice/
 
 
-#BASH
+#BASH <img src=http://painl.es/assets/img/projects/promptastic-g.png width="48">
 
 Bash scripting remains central to nearly all image processing and data organization on the filesystem.
 
@@ -32,7 +32,7 @@ http://steve-parker.org/sh/intro.shtml
 
 http://swcarpentry.github.io/shell-novice/
 
-#R
+#R <img src=https://www.rstudio.com/wp-content/uploads/2014/06/RStudio-Ball.png width="48">
 
 Increasingly we try to do all of our data analysis in R.
 
@@ -57,7 +57,7 @@ http://www.statmethods.net/
 Cookbook for R:  particularly useful for plotting examples
 http://www.cookbook-r.com
 
-#Jupyter
+#Jupyter <img src=https://raw.githubusercontent.com/jupyter/design/master/logo/png-2x/jupyter-sq-text-left.png width="48">
 
 [Jupyter](http://jupyter.org/) is an interactive development environment that conveniently keeps your input and output in the same block that you can rearrange in a notebook format. You can share the notebook with other people for reproducible research, in addition to exporting it as .pdf, .html, .md,. etc. Jupyter was first developed for Python, but now supports 40+ languages (including R) via kernels.
 
@@ -65,8 +65,8 @@ http://www.cookbook-r.com
 
 [R kernel for Jupyter](https://irkernel.github.io/)
 
-
-#FSL
+ 
+#FSL <img src=https://www.ndcn.ox.ac.uk/images/fmrib-carousel-images/fsl-is-a-comprehensive-set-of-analysis-tools-for-fmri-mri-and-dti-images/@@images/image/slide width="48">
 
 FSL has an excellent wiki:
 http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
@@ -75,12 +75,12 @@ Also good to search their listserv with questions:
 https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=fsl%20listserv
 
 
-#ANTs
+#ANTs <img src=http://miykael.github.io/nipype-beginner-s-guide/_images/logoANTS.png width="48">
 The documentation on ANTs is a bit more spotty, but improving.  
 http://stnava.github.io/ANTs/
 
 
-#ANTsR
+#ANTsR 
 This is a great package, that we use more and more.  It is likely that many pipelines will be absorbed under this umbrella in the future.
 http://stnava.github.io/ANTsR/
 
