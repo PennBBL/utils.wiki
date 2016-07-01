@@ -6,7 +6,7 @@ In general, the main tools we use include scripting languages (mainly bash, pyth
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
 
 #Slack
-Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.  This is preferred over email so all communication is public and others can benefit from shared knoweldge. Ask for TDS to invite you.
+Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.  This is preferred over email so all communication is public and others can benefit from shared knowledge. Ask for TDS to invite you.
 
 
 #GitHub
@@ -57,14 +57,15 @@ http://www.statmethods.net/
 Cookbook for R:  particularly useful for plotting examples
 http://www.cookbook-r.com
 
-#jupyter
+#Jupyter
 
 Jupyter is an interactive development environment that conveniently keeps your input and output in the same block that you can rearrange in a notebook format. You can share the notebook with other people for reproducible research, in addition to exporting it as .pdf, .html, .md,. etc. Jupyter was first developed for Python, but now supports 40+ languages (including R) via kernels.
-http://jupyter.org/
 
-https://www.continuum.io/blog/developer/jupyter-and-conda-r
+Get to know what Jupyter can do for you:http://jupyter.org/
 
-https://irkernel.github.io/
+Set up Jupyter and R: https://www.continuum.io/blog/developer/jupyter-and-conda-r
+
+R kernel for Jupyter: https://irkernel.github.io/
 
 
 #FSL
