@@ -20,7 +20,7 @@ https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf
 http://swcarpentry.github.io/git-novice/
 
 
-#BASH <img src=http://www.unixstickers.com/image/cache/data/stickers/binbash/Bash-new.sh-600x600.png width="48">
+#BASH <img src=http://www.unixstickers.com/image/cache/data/stickers/binbash/Bash-new.sh-600x600.png width="68">
 
 Bash scripting remains central to nearly all image processing and data organization on the filesystem.
 
