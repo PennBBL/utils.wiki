@@ -36,8 +36,8 @@ Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/s
 Increasingly we try to do all of our data analysis in R.
 
 1. IDE's
-  *[R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
-  *  [Jupyter](#Jupyter)
+  * [R studio](https://www.rstudio.com/): a great front-end for R; tends to be most useful on your local machine not on the cluster.
+  * [Jupyter](#Jupyter)
 
 2. Tutorials
   + [SWIRL](http://swirlstats.com/): R tutorials within R studio; many students swear by it
