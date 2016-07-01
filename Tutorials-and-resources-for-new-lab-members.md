@@ -5,7 +5,7 @@ In general, the main tools we use include scripting languages (mainly bash, pyth
  
 Please add to this page as you use it! Please offer comments and suggest alternatives.  
 
-#Slack
+#Slack <img src="http://www.greenmellenmedia.com/wp-content/uploads/slack-chat.png" width="48">
 Analysis team communication occurs on Slack, a messaging service which integrates well with github and google drive.  This is preferred over email so all communication is public and others can benefit from shared knowledge. Ask for TDS to invite you.
 
 
