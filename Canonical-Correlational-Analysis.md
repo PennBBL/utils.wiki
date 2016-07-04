@@ -39,7 +39,17 @@ Numerous statistical approaches have been proposed and implemented. We will disc
 Three different implementations of SCCA have been published so far: `SCCAN`, `PMA` and `nscancor`.
 
 1. **SCCAN**: [Sparse CCA in Neuroimaging](http://www.sciencedirect.com/science/article/pii/S1053811913009841)
-  * maximizes the Pearson correlation, in a rotated space, between non- negatively weighted columns of the two input matrices
+  * **main goal**: maximizes the Pearson correlation, in a rotated space, between non- negatively weighted columns of the two input matrices
+  * **sparseness**: enforced by *l1* norm; only applied to the GM measures, not the psychometric measures;
+  * **optimization**: used non-linear gradient descent, followed by a projection step
+  * **projection step**: standard soft-thresholding opera- tion used in ‘1 optimizationwhich is easilymodified to include positivity constraints
+  * **significance testing**: the authors did NOT use permutation testing. Instead, they used a training and testing paradigm (apparently as recommended by reviewers), which allows parameter selection for sparseness (s).
+ * **parameter selection**: s=0.005,0.01,...,0.5. Then fit a polynomial model to map s-> SCCAN-correlation. The s that gives the highest correlation is chosen.
+ * **testing data validation**: <img src="http://www.sciweavers.org/tex2img.php?eq=%20Corr%28X_%7Btest%7Dx_%7Btrain%7D%2C%20Y_%7Btest%7Dy_%7Btrain%7D%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" Corr(X_{test}x_{train}, Y_{test}y_{train})" width="225" height="19" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=X_%7Btest%7D%2C%20Y_%7Btest%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="X_{test}, Y_{test}" width="87" height="18" /> are testing data, and <img src="http://www.sciweavers.org/tex2img.php?eq=x_%7Btrain%7D%2C%20y_%7Btrain%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="x_{train}, y_{train}" width="99" height="17" /> are loadings obtained from passing training data to SCCAN as above
+ * **
+
+
+
 
 2. **PMA**: [Penalized Multivariate Analysis](http://faculty.washington.edu/dwitten/Papers/pmd.pdf), by Daniela M. Witten at University of Washington
   * 
