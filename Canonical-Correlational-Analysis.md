@@ -39,7 +39,7 @@ Numerous statistical approaches have been proposed and implemented. We will disc
 Three different implementations of SCCA have been published so far: `SCCAN`, `PMA` and `nscancor`.
 
 1. **SCCAN**: [Sparse CCA in Neuroimaging](http://www.sciencedirect.com/science/article/pii/S1053811913009841)
-  * 
+  * maximizes the Pearson correlation, in a rotated space, between non- negatively weighted columns of the two input matrices
 
 2. **PMA**: [Penalized Multivariate Analysis](http://faculty.washington.edu/dwitten/Papers/pmd.pdf), by Daniela M. Witten at University of Washington
   * 
