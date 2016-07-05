@@ -45,17 +45,16 @@ Three different implementations of SCCA have been published so far: `SCCAN`, `PM
   * **projection step**: standard soft-thresholding opera- tion used in ‘1 optimizationwhich is easilymodified to include positivity constraints
   * **significance testing**: the authors did NOT use permutation testing. Instead, they used a training and testing paradigm (apparently as recommended by reviewers), which allows parameter selection for sparseness (s).
  * **parameter selection**: s=0.005,0.01,...,0.5. Then fit a polynomial model to map s-> SCCAN-correlation. The s that gives the highest correlation is chosen.
- * **testing data validation**: <img src="http://www.sciweavers.org/tex2img.php?eq=%20Corr%28X_%7Btest%7Dx_%7Btrain%7D%2C%20Y_%7Btest%7Dy_%7Btrain%7D%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" Corr(X_{test}x_{train}, Y_{test}y_{train})" width="225" height="19" />, where <img src="http://www.sciweavers.org/tex2img.php?eq=X_%7Btest%7D%2C%20Y_%7Btest%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="X_{test}, Y_{test}" width="87" height="18" /> are testing data, and <img src="http://www.sciweavers.org/tex2img.php?eq=x_%7Btrain%7D%2C%20y_%7Btrain%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="x_{train}, y_{train}" width="99" height="17" /> are loadings obtained from passing training data to SCCAN as above
- * **
-
-
-
+ * **testing data validation**: Corr(X_test * x_train, Y_test * y_train)
+ * **univariate outcome**: To compare to a univariate analysis.PBAC-sub-scale≈vi where vi is a vector containing the subject GM values at a given voxel (so i takes values 1…p).Entry at ui is zero if pi is N0.01 (unadjusted) and 1 otherwise. Outcomeunivariate=Corr(Xtest*u, PBAC-sub-scaletest).
 
 2. **PMA**: [Penalized Multivariate Analysis](http://faculty.washington.edu/dwitten/Papers/pmd.pdf), by Daniela M. Witten at University of Washington
-  * 
+  * *regularization*: lasso
 
 3. **nscancor**:[Non-negative Sparse CCA](https://cran.r-project.org/web/packages/nscancor/nscancor.pdf)
-  * 
+  * *glmnet* this package uses glmnet to fit a GLM with lasso or elasticnet regularization
+  * **sparseness**: The elasticnet mixing parameter, with 0≤α≤ 1. The penalty is defined as (1-α)/2||β||_2^2+α||β||_1. alpha=1 is the lasso penalty, and alpha=0 the ridge penalty.
+  * **max correlation**: Because constrained canonical vectors no longer correspond to true eigenvectors of the cross- covariance matrix and are usually not pairwise conjugate (i.e. the canonical variables are not un- correlated), special attention needs to be paid when computing more than a single pair of canonical vectors. nscancor implements a generalized deflation (GD) scheme. For each domain, a basis of the space spanned by the previous canonical variables is computed. Then, the correlation of the current pair of canonical variables is maximized after projecting each current canonical vector to the ortho-complement space of its respective basis. This
  
 
 
