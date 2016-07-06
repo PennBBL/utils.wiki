@@ -54,7 +54,14 @@ Three different implementations of SCCA have been published so far: `SCCAN`, `PM
 3. **nscancor**:[Non-negative Sparse CCA](https://cran.r-project.org/web/packages/nscancor/nscancor.pdf)
   * *glmnet* this package uses glmnet to fit a GLM with lasso or elasticnet regularization
   * **sparseness**: The elasticnet mixing parameter, with 0≤α≤ 1. The penalty is defined as (1-α)/2||β||_2^2+α||β||_1. alpha=1 is the lasso penalty, and alpha=0 the ridge penalty.
-  * **max correlation**: Because constrained canonical vectors no longer correspond to true eigenvectors of the cross- covariance matrix and are usually not pairwise conjugate (i.e. the canonical variables are not un- correlated), special attention needs to be paid when computing more than a single pair of canonical vectors. nscancor implements a generalized deflation (GD) scheme. For each domain, a basis of the space spanned by the previous canonical variables is computed. Then, the correlation of the current pair of canonical variables is maximized after projecting each current canonical vector to the ortho-complement space of its respective basis. This
+  * **max correlation**: Because constrained canonical vectors no longer correspond to true eigenvectors of the cross- covariance matrix and are usually not pairwise conjugate (i.e. the canonical variables are not un- correlated), special attention needs to be paid when computing more than a single pair of canonical vectors. nscancor implements a generalized deflation (GD) scheme. For each domain, a basis of the space spanned by the previous canonical variables is computed. Then, the correlation of the current pair of canonical variables is maximized after projecting each current canonical vector to the ortho-complement space of its respective basis.
+
+  **Regularization**
+   * useful resources: 
+
+     [1)](http://www.stat.cmu.edu/~larry/=sml/sparsity.pdf)
+     
+     [2)](https://en.wikipedia.org/wiki/Elastic_net_regularization)
  
 
 
