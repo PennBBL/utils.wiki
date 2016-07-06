@@ -62,6 +62,8 @@ Three different implementations of SCCA have been published so far: `SCCAN`, `PM
      [1)](http://www.stat.cmu.edu/~larry/=sml/sparsity.pdf)
      
      [2)](https://en.wikipedia.org/wiki/Elastic_net_regularization)
+
+     [3)](http://statweb.stanford.edu/~tibs/sta305files/Rudyregularization.pdf)
  
 
 
