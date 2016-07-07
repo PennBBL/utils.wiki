@@ -1,13 +1,15 @@
 
 In order to have the appropriate settings for R libraries and versions as part of the BBL group, all users must have the following line at the end of their .bash_profile:
 
-source /data/joy/BBL/applications/bashrc
+`source /data/joy/BBL/applications/bashrc`
 
 This sets up important options for BBL users including important R library config options
 
 Note that the default BBL R version is 3.2.3 (“wooden christmas tree”)
 
-R libraries for this version now go here by default /data/joy/BBL/applications/Rlibraries/3.2
+R libraries for this version now go here by default 
+
+`/data/joy/BBL/applications/Rlibraries/3.2`
 
 If you want to install something elsewhere (or use a different package version), you can do so by setting your $R_LIBS_USER variable to a different location
 
