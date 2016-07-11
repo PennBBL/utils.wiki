@@ -19,3 +19,5 @@ To avoid this, in your R console session type the command below—this will fix 
 
 `options(download.file.method = "wget")`
 
+Note: The .Rprofile with the above text appended to it is automatically created by sourcing the BBLs bashrc as of 2016-07-08
+
