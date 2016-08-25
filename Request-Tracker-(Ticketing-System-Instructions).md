@@ -1,3 +1,4 @@
+# How to submit an issue or request for action:
 ==Basic Facts==
 
 '''Request Tracker (RT)''' is an open source software package created by [http://bestpractical.com/ Best Practical Solutions, LLC]. BBL staff use RT to track all support, development, data analysis and other activities across the lab requestors and projects. 
