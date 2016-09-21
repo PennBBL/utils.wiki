@@ -12,7 +12,10 @@ Analysis team communication occurs on [Slack](https://slack.com/), a messaging s
 #GitHub <a name="github"></a><img src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png" width="48">
 There are lots of good ones out there.  Ask for an invite to the BBL's private repos.  
 
-For tutorials, see the list [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
+For tutorials, see this [page](https://www.atlassian.com/git/).
+
+Also check out this list [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
+
 
 Also check out egenn's excellent presentation [here](https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf)
 
