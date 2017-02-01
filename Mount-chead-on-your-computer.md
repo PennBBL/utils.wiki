@@ -6,9 +6,9 @@ But first, you need to install some tools on your computer. Since I have a mac, 
 
 [sshfs](https://github.com/osxfuse/sshfs/releases)
 
-Then you need to create a local folder to be mounted on(in the example below, mine is at ~/Desktop/BBL/).
+Then you need to create a local folder to be mounted on.
 
 Finally, run this line to mount the drive.
 
-`sshfs hxia@chead:/data/joy/BBL ~/Desktop/BBL/ -o volname=BBL,auto_cache,ssh_command='ssh -c arcfour',defer_permissions`
+`sshfs [username]@chead:/data/joy/BBL [path to your local folder] -o volname=BBL,auto_cache,ssh_command='ssh -c arcfour',defer_permissions`
 
