@@ -8,6 +8,8 @@ Below attached is a matlab script for the Gordon parcellation. You can modify it
 
 This is not the easiest way to do this. An alternative is to take the label as scalar measure and save it to ".dscalar.nii" instead. 
 
+Or if you want to visualize the .gii file directly. You could also plot it with the method stated in http://www.artefact.tk/software/matlab/gifti/ as long as you have ".surf.gii" files. 
+
 ```matlab
 
 function ciftiDLabelUpdateUglyFromGii(wbCommand, ciftiLabelFileRead, ciftiLabelFileWrite, giiLabelVector, matlabLabel, modularColormap)
