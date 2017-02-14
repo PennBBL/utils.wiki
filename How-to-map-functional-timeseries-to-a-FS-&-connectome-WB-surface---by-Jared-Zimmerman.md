@@ -9,7 +9,7 @@ Email Jared at ‘jaredz at mail dot med dot upenn dot edu’ or slack him @jare
 
 
 ***
-**Project directory and software:**
+### **Project directory and software:**
 
 The project directory is: /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/
 Henceforth, $Project_Dir
@@ -57,13 +57,19 @@ I started by using the processed, denoised, unsmoothed resting-state functional 
 Next it underwent the following manipulations before being input into the IndividualParcellation.sh script.
 
 1.	Coregistration to freesurfer T1 native structural volume – Done with freesurfers bbregister
+     
     a.	e.g. $Project_Dir/data/func/100056/coreg/fs_ep2struct_fsl.dat
+
 2.	Projection from volume to freesurfer native surfaces – done with mri_vol2surf
 3.	Smoothing with a 6mm FWHM on the surface – Done in same call of mri_vol2surf
+     
     a.	e.g. $Project_Dir/data/func/100056/surf/lh.sm6.residualised.mgh
+
 4.	Resampling from freesurfer native surface to freesurfer fsaverage4 atlas surface – done with mri_surf2surf
+     
     a.	e.g. . $Project_Dir/data/func/100056/surf/lh.fs4.sm6.residualised.mgh
 5.	Reshaping of the data matrix of e.g. lh.fs4.sm6.residualised.mgh from a nVerts x 1 x 1 x nVols matrix to a nVerts x nVols x 1 matrix – done with a matlab script $Project_Dir/software/matlab/squeezeFuncSurf.m
+    
     a.	e.g. $Project_Dir/data/func/100056/surf/lh.squeezed.fs4.sm6.residualised.mgh
 
 
