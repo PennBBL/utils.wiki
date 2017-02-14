@@ -12,17 +12,17 @@ Email Jared at ‘jaredz at mail dot med dot upenn dot edu’ or slack him @jare
 
 # **Project directory and software:**
 
-The project directory is: /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/
+The project directory is: `/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/`
 Henceforth, $Project_Dir
 
-The software for running the individual parcellations is compiled Matlab code that was downloaded from http://nmr.mgh.harvard.edu/bid/DownLoad.html on 9/30/2017.  It is installed on CFN @ /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/IndiPar_v1.0/ and instructions on running it are in the user manual at /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/User_Manual_for_IndiPar_v1.0.txt
+The software for running the individual parcellations is compiled Matlab code that was downloaded from http://nmr.mgh.harvard.edu/bid/DownLoad.html on 9/30/2017.  It is installed on CFN @ `/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/IndiPar_v1.0/` and instructions on running it are in the user manual at `/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/User_Manual_for_IndiPar_v1.0.txt`
 
 The script IndividualParcellation.sh is a wrapper to run the compiled Matlab code and must be run from within the IndiPar_v1.0 directory.  This doesn’t need to be added to your .bash_profile to run
 
-Running this software requires installing the Matlab Compiler Runtime which comes distributed with the package, and I have installed it to: /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/ 
+Running this software requires installing the Matlab Compiler Runtime which comes distributed with the package, and I have installed it to: `/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/ `
 
 You do need to add the Matlab Compiler Runtime to your .bash_profile to run it by adding the following line:
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/runtime/glnxa64:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/bin/glnxa64:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/sys/os/glnxa64 
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/runtime/glnxa64:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/bin/glnxa64:/data/joy/BBL/projects/zimmermanSingleSubjectParcellation/software/IndiPar_v1.0_with_MCR_Package/MCR_Installer/v85/sys/os/glnxa64`
 
 If you already have Matlab Compiler Runtime installed and added to your search path in another location make sure it is the same version as this.  I believe the script is dependent on the correct copy of the MCR in order to run, so swap for this one if you use another version.  Don’t ever add the MCR path to the Matlab search path, things will break and you will have to restart Matlab.
 
@@ -35,7 +35,7 @@ Data is in $Project_Dir/data/ that has subdirectories demos, func, struct, parc,
 
 ###*Demos:*
 
-The csv file zimmerman_n697_fsQAt1QArestQAr_sample.csv contains the n697 sample I used including demographic data and data quality metrics for these subject.  This was created with a matlab script used to select my sample based on demographic, resting-state, T1 and freesurfer recon QA data, which results in n=697 subjects who passed all QA.  This was prior to the late 2016 update of the Freesurfer QA process which likely added a couple hundred subjects.
+The csv file `zimmerman_n697_fsQAt1QArestQAr_sample.csv` contains the n697 sample I used including demographic data and data quality metrics for these subject.  This was created with a matlab script used to select my sample based on demographic, resting-state, T1 and freesurfer recon QA data, which results in n=697 subjects who passed all QA.  This was prior to the late 2016 update of the Freesurfer QA process which likely added a couple hundred subjects.
 
 ###*Func:*
 
@@ -47,31 +47,32 @@ Set this folder as your Freesurfer $SUBJECTS_DIR prior to doing any work with th
 
 ###*Parc:*
 
-Full results of the parcellation for each subject are in $Project_Dir/data/parc/ParcellationResults/ which is a directory automatically made by the IndividualParcellation.sh script.  See below for further details about the files in each subject folder in here.  $Project_Dir/data/parc/input is a symlinked directory that contains only links to the final processed residual time-series projected onto the Freesurfer fsaverage4 surface which are the inputs to the IndividualParcellation.sh script.
+Full results of the parcellation for each subject are in `$Project_Dir/data/parc/ParcellationResults/` which is a directory automatically made by the IndividualParcellation.sh script.  See below for further details about the files in each subject folder in here.  $Project_Dir/data/parc/input is a symlinked directory that contains only links to the final processed residual time-series projected onto the Freesurfer fsaverage4 surface which are the inputs to the IndividualParcellation.sh script.
 
 
 ***
 #**Overview of data processing workflow:**
 
-I started by using the processed, denoised, unsmoothed resting-state functional data e.g. /data/joy/BBL/studies/pnc/processedData/restbold/restbold_201607151621/100056/20101023x4008/regress/100056_20101023x4008_residualised.nii.gz
+I started by using the processed, denoised, unsmoothed resting-state functional data e.g. `/data/joy/BBL/studies/pnc/processedData/restbold/restbold_201607151621/100056/20101023x4008/regress/100056_20101023x4008_residualised.nii.gz`
 
 Next it underwent the following manipulations before being input into the IndividualParcellation.sh script.
 
 1.	Coregistration to freesurfer T1 native structural volume – Done with freesurfers bbregister
      
-    a.	e.g. $Project_Dir/data/func/100056/coreg/fs_ep2struct_fsl.dat
+    	e.g. `$Project_Dir/data/func/100056/coreg/fs_ep2struct_fsl.dat`
 
 2.	Projection from volume to freesurfer native surfaces – done with mri_vol2surf
 3.	Smoothing with a 6mm FWHM on the surface – Done in same call of mri_vol2surf
      
-    a.	e.g. $Project_Dir/data/func/100056/surf/lh.sm6.residualised.mgh
+    	e.g. `$Project_Dir/data/func/100056/surf/lh.sm6.residualised.mgh`
 
 4.	Resampling from freesurfer native surface to freesurfer fsaverage4 atlas surface – done with mri_surf2surf
      
-    a.	e.g. . $Project_Dir/data/func/100056/surf/lh.fs4.sm6.residualised.mgh
-5.	Reshaping of the data matrix of e.g. lh.fs4.sm6.residualised.mgh from a nVerts x 1 x 1 x nVols matrix to a nVerts x nVols x 1 matrix – done with a matlab script $Project_Dir/software/matlab/squeezeFuncSurf.m
+    	e.g. . `$Project_Dir/data/func/100056/surf/lh.fs4.sm6.residualised.mgh`
+
+5.	Reshaping of the data matrix of e.g. lh.fs4.sm6.residualised.mgh from a nVerts x 1 x 1 x nVols matrix to a nVerts x nVols x 1 matrix – done with a matlab script `$Project_Dir/software/matlab/squeezeFuncSurf.m`
     
-    a.	e.g. $Project_Dir/data/func/100056/surf/lh.squeezed.fs4.sm6.residualised.mgh
+    	e.g. `$Project_Dir/data/func/100056/surf/lh.squeezed.fs4.sm6.residualised.mgh`
 
 
 These steps are carried out in the shell script $Project_Dir/software/utils/surfaceProjection.sh  This process was run first on a sub-sample where n=100, and then run on the remaining n=597.  Copies of the surfaceProjection.sh script with the n100 sample subject list and n597 subject list are found in this directory too
