@@ -6,8 +6,10 @@ This project implements the single-subject parcellation of the Yeo networks from
 
 Email Jared at ‘jaredz at mail dot med dot upenn dot edu’ or slack him @jaredz for any questions.
 
-**Project directory and software:**
+
+
 ***
+**Project directory and software:**
 
 The project directory is: /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/
 Henceforth, $Project_Dir
@@ -25,17 +27,18 @@ If you already have Matlab Compiler Runtime installed and added to your search p
 
 The scripts to do the processing, parcellation, and analysis of parcellation are found in $Project_Dir/software/utils and $Project_Dir/software/matlab and will be discussed below
 
-Data directories:
+
+**Data directories:**
 
 Data is in $Project_Dir/data/ that has subdirectories demos, func, struct, parc, which contain respectively the demographic and sample data, processed functional data, a symlinked directory to the Freesurfer recons of the structural data ($SUBJECTS_DIR), and the results of the parcellation.
 
-Demos:
+*Demos:*
 The csv file zimmerman_n697_fsQAt1QArestQAr_sample.csv contains the n697 sample I used including demographic data and data quality metrics for these subject.  This was created with a matlab script used to select my sample based on demographic, resting-state, T1 and freesurfer recon QA data, which results in n=697 subjects who passed all QA.  This was prior to the late 2016 update of the Freesurfer QA process which likely added a couple hundred subjects.
 
-Func:
+*Func:*
 This folder contains preprocessed functional resting-state data for all subjects projected to the Freesurfer surface which are needed for running the IndiPar parcellation code.  It also contains intermediary files and registrations needed for projecting to the surface.  See below for more details on what’s been done to these data.
 
-Struct: 
+_Struct:_ 
 Set this folder as your Freesurfer $SUBJECTS_DIR prior to doing any work with these individual parcellations.  This is like the proper PNC $SUBJECTS_DIR except that this directory is organized only by BBL id (i.e $SUBJECTS_DIR/bblid/<recon data here>) instead of by bblid and acquisition id (i.e. $SUBJECTS_DIR/bblid/scanid/<recon data here>).  For subjects with multiple T1 acquisitions the one with the best Freesurfer QC was chosen, see the zimmerman_n697_fsQAt1QArestQAr_sample.csv sample file for specifics
 
 Parc:
