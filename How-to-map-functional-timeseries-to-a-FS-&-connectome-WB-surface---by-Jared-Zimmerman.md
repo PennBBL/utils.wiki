@@ -6,7 +6,9 @@ This project implements the single-subject parcellation of the Yeo networks from
 
 Email Jared at ‘jaredz at mail dot med dot upenn dot edu’ or slack him @jaredz for any questions.
 
-Project directory and software:
+*****Project directory and software:*****
+
+
 
 The project directory is: /data/joy/BBL/projects/zimmermanSingleSubjectParcellation/
 Henceforth, $Project_Dir
