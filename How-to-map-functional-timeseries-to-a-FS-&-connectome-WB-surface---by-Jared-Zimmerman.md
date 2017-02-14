@@ -33,32 +33,38 @@ The scripts to do the processing, parcellation, and analysis of parcellation are
 Data is in $Project_Dir/data/ that has subdirectories demos, func, struct, parc, which contain respectively the demographic and sample data, processed functional data, a symlinked directory to the Freesurfer recons of the structural data ($SUBJECTS_DIR), and the results of the parcellation.
 
 *Demos:*
+
 The csv file zimmerman_n697_fsQAt1QArestQAr_sample.csv contains the n697 sample I used including demographic data and data quality metrics for these subject.  This was created with a matlab script used to select my sample based on demographic, resting-state, T1 and freesurfer recon QA data, which results in n=697 subjects who passed all QA.  This was prior to the late 2016 update of the Freesurfer QA process which likely added a couple hundred subjects.
 
 *Func:*
+
 This folder contains preprocessed functional resting-state data for all subjects projected to the Freesurfer surface which are needed for running the IndiPar parcellation code.  It also contains intermediary files and registrations needed for projecting to the surface.  See below for more details on what’s been done to these data.
 
-_Struct:_ 
+*Struct:* 
+
 Set this folder as your Freesurfer $SUBJECTS_DIR prior to doing any work with these individual parcellations.  This is like the proper PNC $SUBJECTS_DIR except that this directory is organized only by BBL id (i.e $SUBJECTS_DIR/bblid/<recon data here>) instead of by bblid and acquisition id (i.e. $SUBJECTS_DIR/bblid/scanid/<recon data here>).  For subjects with multiple T1 acquisitions the one with the best Freesurfer QC was chosen, see the zimmerman_n697_fsQAt1QArestQAr_sample.csv sample file for specifics
 
-Parc:
+*Parc:*
+
 Full results of the parcellation for each subject are in $Project_Dir/data/parc/ParcellationResults/ which is a directory automatically made by the IndividualParcellation.sh script.  See below for further details about the files in each subject folder in here.  $Project_Dir/data/parc/input is a symlinked directory that contains only links to the final processed residual time-series projected onto the Freesurfer fsaverage4 surface which are the inputs to the IndividualParcellation.sh script.
 
-Overview of data processing workflow:
+
+***
+**Overview of data processing workflow:**
 
 I started by using the processed, denoised, unsmoothed resting-state functional data e.g. /data/joy/BBL/studies/pnc/processedData/restbold/restbold_201607151621/100056/20101023x4008/regress/100056_20101023x4008_residualised.nii.gz
 
 Next it underwent the following manipulations before being input into the IndividualParcellation.sh script.
 
 1.	Coregistration to freesurfer T1 native structural volume – Done with freesurfers bbregister
-a.	e.g. $Project_Dir/data/func/100056/coreg/fs_ep2struct_fsl.dat
+    a.	e.g. $Project_Dir/data/func/100056/coreg/fs_ep2struct_fsl.dat
 2.	Projection from volume to freesurfer native surfaces – done with mri_vol2surf
 3.	Smoothing with a 6mm FWHM on the surface – Done in same call of mri_vol2surf
-a.	e.g. $Project_Dir/data/func/100056/surf/lh.sm6.residualised.mgh
+    a.	e.g. $Project_Dir/data/func/100056/surf/lh.sm6.residualised.mgh
 4.	Resampling from freesurfer native surface to freesurfer fsaverage4 atlas surface – done with mri_surf2surf
-a.	e.g. . $Project_Dir/data/func/100056/surf/lh.fs4.sm6.residualised.mgh
+    a.	e.g. . $Project_Dir/data/func/100056/surf/lh.fs4.sm6.residualised.mgh
 5.	Reshaping of the data matrix of e.g. lh.fs4.sm6.residualised.mgh from a nVerts x 1 x 1 x nVols matrix to a nVerts x nVols x 1 matrix – done with a matlab script $Project_Dir/software/matlab/squeezeFuncSurf.m
-a.	e.g. $Project_Dir/data/func/100056/surf/lh.squeezed.fs4.sm6.residualised.mgh
+    a.	e.g. $Project_Dir/data/func/100056/surf/lh.squeezed.fs4.sm6.residualised.mgh
 
 
 These steps are carried out in the shell script $Project_Dir/software/utils/surfaceProjection.sh  This process was run first on a sub-sample where n=100, and then run on the remaining n=597.  Copies of the surfaceProjection.sh script with the n100 sample subject list and n597 subject list are found in this directory too
