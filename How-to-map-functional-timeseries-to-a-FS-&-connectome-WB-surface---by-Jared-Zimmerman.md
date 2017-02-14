@@ -28,11 +28,11 @@ If you already have Matlab Compiler Runtime installed and added to your search p
 The scripts to do the processing, parcellation, and analysis of parcellation are found in $Project_Dir/software/utils and $Project_Dir/software/matlab and will be discussed below
 
 
-**Data directories:**
+##**Data directories:**
 
 Data is in $Project_Dir/data/ that has subdirectories demos, func, struct, parc, which contain respectively the demographic and sample data, processed functional data, a symlinked directory to the Freesurfer recons of the structural data ($SUBJECTS_DIR), and the results of the parcellation.
 
-*Demos:*
+#*Demos:*
 
 The csv file zimmerman_n697_fsQAt1QArestQAr_sample.csv contains the n697 sample I used including demographic data and data quality metrics for these subject.  This was created with a matlab script used to select my sample based on demographic, resting-state, T1 and freesurfer recon QA data, which results in n=697 subjects who passed all QA.  This was prior to the late 2016 update of the Freesurfer QA process which likely added a couple hundred subjects.
 
