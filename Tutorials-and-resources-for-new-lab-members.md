@@ -1,4 +1,4 @@
-###Useful resources for those who join BBL as a new analyst, student, or post-doc.  
+### Useful resources for those who join BBL as a new analyst, student, or post-doc.  
 
 In general, the main tools we use include scripting languages (mainly bash, python), data analysis packages (R, MATLAB, SAS, STATA, SPSS), and imaging software packages (FSL, ANTS, AFNI, SPM). In general, it is recommended to start with [bash](#bash), [R](#r), [FSL](#fsl) (for fMRI), [ANTs](#ants) (for registration), and [ANTsR](#antsr).   [Github](#github) is of course critical for code maintenance and documentation via wikis; analysis team communication occurs on [Slack](#slack).  I have heard good things about [software carpentry workshops](http://software-carpentry.org/workshops/), if one is being offered soon/nearby .  
 
