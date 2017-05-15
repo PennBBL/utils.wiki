@@ -28,6 +28,8 @@ Bash scripting remains central to nearly all image processing and data organizat
 
 Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/scripting/tutoriallist) on the web:
 
+* [Art of the command line](https://github.com/jlevy/the-art-of-command-line)
+
 * [BashGuide](http://mywiki.wooledge.org/BashGuide)
 
 * [Steve-Parker](http://steve-parker.org/sh/intro.shtml)
