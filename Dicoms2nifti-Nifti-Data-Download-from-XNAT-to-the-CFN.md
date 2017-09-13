@@ -2,7 +2,7 @@
 
 The original dicoms2nifti.py script created by Chad Jackson serves as a tool for interaction between the CFN and xnat. For a specified scanid, it will download imaging sequence data found in xnat but not on CFN (within the parameters specified). 
 
-### Note this assumes your sourcing the BBL bashrc file with the line 'source /data/joy/BBL/applications/bashrc' in your .bash_profile which has alias python='/share/apps/python/Python-2.7.9/bin/python' and the proper PYTHONPATH variables.
+###**Note** this assumes your sourcing the BBL bashrc file with the line 'source /data/joy/BBL/applications/bashrc' in your .bash_profile which has alias python='/share/apps/python/Python-2.7.9/bin/python' and the proper PYTHONPATH variables.
 Other versions of python on the CFN cluster will not work with this.
 
 ###**Script Overview (version 3.0):**
