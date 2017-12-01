@@ -58,7 +58,9 @@ Increasingly we try to do all of our data analysis in R.
   + [R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
 
   + Other useful R markdown tutorials:
+
      http://rmarkdown.rstudio.com/lesson-1.html
+
      R markdown cheatsheet: https://drive.google.com/open?id=10uYmezSDrFbMtMYrVxsmU0CT9AxXsFKK
 
   + [Shiny](http://shiny.rstudio.com/): a great tool for making interactive web applications of graphs
