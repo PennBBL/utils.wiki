@@ -56,6 +56,11 @@ Increasingly we try to do all of our data analysis in R.
 
 3. R-related tools
   + [R markdown](http://rmarkdown.rstudio.com/): a great tool for making R output into a nice, reproducible product
+
+  + Other useful R markdown tutorials:
+     http://rmarkdown.rstudio.com/lesson-1.html
+     R markdown cheatsheet: https://drive.google.com/open?id=10uYmezSDrFbMtMYrVxsmU0CT9AxXsFKK
+
   + [Shiny](http://shiny.rstudio.com/): a great tool for making interactive web applications of graphs
 
 #Jupyter<a name="Jupyter"></a> <img src=https://raw.githubusercontent.com/jupyter/design/master/logo/png-2x/jupyter-sq-text-left.png width="48">
