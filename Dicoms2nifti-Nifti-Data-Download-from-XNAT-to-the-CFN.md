@@ -5,6 +5,8 @@ The original dicoms2nifti.py script created by Chad Jackson serves as a tool for
 ###**Note** this assumes your sourcing the BBL bashrc file with the line 'source /data/joy/BBL/applications/bashrc' in your .bash_profile which has alias python='/share/apps/python/Python-2.7.9/bin/python' and the proper PYTHONPATH variables.
 Other versions of python on the CFN cluster will not work with this.
 
+###**Note** For scans uploaded after 11/01/2017 to the new xnat, use /data/joy/BBL/applications/scripts/bin/dicoms2nifti_bblxnat.py
+
 ###**Script Overview (version 3.0):**
 
 /data/joy/BBL/applications/scripts/bin/dicoms2nifti.py
