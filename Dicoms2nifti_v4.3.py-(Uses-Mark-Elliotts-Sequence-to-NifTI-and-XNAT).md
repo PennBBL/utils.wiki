@@ -1,4 +1,5 @@
 Basic usage:
+This is the current (latest) dicoms2nifti for data processing use. This will not create niftis in the same way as the GO sample was processed.
 Dicoms2nifti_v4.3.py is a wrapper for Mark Elliott's sequeunce2nifti.sh (and dicom2nifti.sh) It takes dicoms from XNAT, downloads them, and passes them to sequence2nifti based on the qluxtype in the sequence. Qluxtype is setup by Karthik during the initial Project creation in XNAT. The Qluxtype options are (the words in all CAPS followed by a ) ):
     
 
