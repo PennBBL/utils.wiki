@@ -24,8 +24,9 @@ _Here you need to change `serverDir`,`workingdir`,`outdir`, and `save the result
 2. `perm_par_fold.R`: script performs one five-fold cross-validation of MSNR on the data. 
 _Here you need to change `serverDir`,`workingdir`,`outdir`, and `save the result` section as appropriate to your project. `lam1.vals` and `lam2.vals` control the search parameter space. Additionally, to select n=150, set this up in the code block `assemble data` and `generate sets`._
 3. 'perm_par_fold_job_submit.sh': _Here you need to change `logFile`,`codeDir` as appropriate to your projlsect.
-######## example to select 150 for prototyping ########
+###### example to select 150 for prototyping ######
 `As.train = As.not.valid[lists.train[[f]][1:100],,]`
+
 `As.test = As.not.valid[lists.test[[f]][1:50],,]`
 
 # To Run #
