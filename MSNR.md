@@ -1,3 +1,5 @@
+# General Structure #
+
 ## Data ##
 * `/cbica/projects/GURLAB/projects/xia_MSNR/data/original_data.RData`
 * Organization:
@@ -25,4 +27,8 @@ _Here you need to change `serverDir`,`workingdir`,`outdir`, and `save the result
 ######## example to select 150 for prototyping ########
 `As.train = As.not.valid[lists.train[[f]][1:100],,]`
 `As.test = As.not.valid[lists.test[[f]][1:50],,]`
+
+# To Run #
+Once you have everything set up as above (appropriate paths and variables have been named and changed), you can just execute `org_par_fold_job_submit.sh` to get the model of MSNR on the original data, and `perm_par_fold_job_submit.sh` to get the permuted models of MSNR on the permutated data. I will add the analysis code later as well as you work through generate these results. 
+Note, the run time is long since it's 5 fold over 1001 runs. On `CBICA`, it took me 2-3 days when everything ran perfectly.
 
