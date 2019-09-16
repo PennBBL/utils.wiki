@@ -33,3 +33,9 @@ _Here you need to change `serverDir`,`workingdir`,`outdir`, and `save the result
 Once you have everything set up as above (appropriate paths and variables have been named and changed), you can just execute `org_par_fold_job_submit.sh` to get the model of MSNR on the original data, and `perm_par_fold_job_submit.sh` to get the permuted models of MSNR on the permutated data. I will add the analysis code later as well as you work through generate these results. 
 Note, the run time is long since it's 5 fold over 1001 runs. On `CBICA`, it took me 2-3 days when everything ran perfectly.
 
+# Output Interpretation #
+The key outputs are `model_out`, `best_lam1`, `best_lam2`, `As.valid.error`, and `As.test.matrix`.
+* `As.test.matrix`: this is the cross-validation error matrix averaged across five folds.
+* `best_lam1` and `best_lam2` are the penalities gave the best (lowest) error in the 5-fold cross-validation.
+* `As.valid.error` is the error in the true validation set, which should be comparable to the lowest in the `As.test.matrix`. This is also the value to which all permutation runs should be compared to.
+* `model_out` contains all the meat! And the most important one is `gamma`, which contains the coefficient matrix for each covariate ran. Specifically, `gamma` is a 3d matrix, x * p * p, where x is the number of covariates and p is the number of community. For example, `gamma[1,:,:]` denotes the community-level relationship between covariate 1 and all the community connectivities. `theta` is the low-rank mean connectivity matrix across subjects.
